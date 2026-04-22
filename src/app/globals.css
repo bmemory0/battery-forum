@@ -1,0 +1,101 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+@import "tailwindcss";
+
+
+:root {
+  /* Colors - Primary */
+  --color-primary-normal: #0066FF;
+  --color-primary-strong: #005EEB;
+  --color-primary-heavy: #0054D1;
+  --color-primary-alt: #EAF2FE;
+
+  /* Colors - Cool Neutral */
+  --color-neutral-99: #F7F7F8;
+  --color-neutral-98: #F4F4F5;
+  --color-neutral-96: #EAEBEC;
+  --color-neutral-94: #E1E2E4;
+  --color-neutral-70: #989BA2;
+  --color-neutral-50: #70737C;
+  --color-neutral-30: #46474C;
+  --color-neutral-25: #37383C;
+  --color-neutral-20: #292A2D;
+  --color-neutral-15: #1B1C1E;
+  --color-neutral-12: #171719;
+
+  /* Colors - Status */
+  --color-status-positive: #00BF40;
+  --color-status-cautionary: #FF9200;
+  --color-status-negative: #FF4242;
+  --color-accent-violet: #6541F2;
+
+  /* Semantic - Text/Label */
+  --color-label-strong: rgba(23, 23, 25, 1);
+  --color-label-normal: rgba(46, 47, 51, 0.88);
+  --color-label-neutral: rgba(55, 56, 60, 0.61);
+  --color-label-alternative: rgba(55, 56, 60, 0.28);
+  --color-label-disable: rgba(55, 56, 60, 0.16);
+
+  /* Semantic - Background */
+  --color-bg-normal: #FFFFFF;
+  --color-bg-alternative: #F7F7F8;
+  --color-bg-elevated: #FFFFFF;
+  --color-bg-neutral: rgba(112, 115, 124, 0.05);
+
+  /* Semantic - Line/Divider */
+  --color-line-normal: rgba(112, 115, 124, 0.22);
+  --color-line-neutral: rgba(112, 115, 124, 0.16);
+  --color-line-alternative: rgba(112, 115, 124, 0.08);
+  --color-line-solid-normal: #E1E2E4;
+
+  /* Shadows */
+  --shadow-normal: 0 0 1px rgba(23, 23, 23, 0.06), 0 1px 2px rgba(23, 23, 23, 0.07);
+  --shadow-strong: 0 0 1px rgba(0, 0, 0, 0.12), 0 1px 8px rgba(0, 0, 0, 0.10);
+  --shadow-heavy: 0 0 1px rgba(0, 0, 0, 0.12), 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+@theme {
+  --font-sans: "Pretendard", Arial, Helvetica, sans-serif;
+  --font-brand: "Wanted Sans Variable", "Pretendard", sans-serif;
+}
+
+
+/* Dark Mode Overrides */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-normal: #17171A;
+    --color-bg-alternative: #1B1C1E;
+    --color-bg-elevated: #212225;
+    --color-label-strong: rgba(247, 247, 248, 1);
+    --color-label-normal: rgba(247, 247, 248, 0.88);
+  }
+}
+
+body {
+  background-color: var(--color-bg-normal);
+  color: var(--color-label-strong);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography Scale Utilities */
+@layer utilities {
+  .wds-display-1 { font-size: 56px; line-height: 72px; font-weight: 700; letter-spacing: -0.032em; }
+  .wds-display-2 { font-size: 40px; line-height: 52px; font-weight: 700; letter-spacing: -0.028em; }
+  .wds-display-3 { font-size: 36px; line-height: 48px; font-weight: 700; letter-spacing: -0.027em; }
+  .wds-title-1 { font-size: 32px; line-height: 44px; font-weight: 700; letter-spacing: -0.025em; }
+  .wds-title-2 { font-size: 28px; line-height: 38px; font-weight: 700; letter-spacing: -0.024em; }
+  .wds-title-3 { font-size: 24px; line-height: 32px; font-weight: 700; letter-spacing: -0.023em; }
+  .wds-heading-1 { font-size: 22px; line-height: 30px; font-weight: 700; letter-spacing: -0.019em; }
+  .wds-heading-2 { font-size: 20px; line-height: 28px; font-weight: 700; letter-spacing: -0.012em; }
+  .wds-headline-1 { font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.002em; }
+  .wds-headline-2 { font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: 0em; }
+  .wds-body-1 { font-size: 16px; line-height: 24px; font-weight: 500; letter-spacing: 0.006em; }
+  .wds-body-1r { font-size: 16px; line-height: 26px; font-weight: 500; letter-spacing: 0.006em; }
+  .wds-body-2 { font-size: 15px; line-height: 22px; font-weight: 500; letter-spacing: 0.010em; }
+  .wds-body-2r { font-size: 15px; line-height: 24px; font-weight: 500; letter-spacing: 0.010em; }
+  .wds-label-1 { font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: 0.015em; }
+  .wds-label-2 { font-size: 13px; line-height: 18px; font-weight: 600; letter-spacing: 0.019em; }
+  .wds-caption-1 { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.025em; }
+  .wds-caption-2 { font-size: 11px; line-height: 14px; font-weight: 500; letter-spacing: 0.031em; }
+}
